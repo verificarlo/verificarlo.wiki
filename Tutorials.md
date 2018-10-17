@@ -11,7 +11,7 @@ This tutorial demonstrates how to use Verificarlo to study and improve the numer
 Log into romeologin1.univ-reims.fr with X11 forwarding
 
 ```
-$ ssh -X romeologin1.univ-reims.fr
+$ ssh -Y romeologin1.univ-reims.fr
 ```
 
 Retrieve and unpack the tutorial sources,
@@ -25,13 +25,14 @@ tp-verificarlo-sources/plot.py
 tp-verificarlo-sources/run.sh
 ```
 
-Allocate one interactive node in the vihps partition to run verificarlo jobs,
+Open a second terminal, and allocate one interactive node in the vihps partition to run verificarlo jobs,
+you will keep the first terminal on the mainframe for plotting and visualizing results,
 
 ```
-$ salloc --nodes=1 --partition=short srun --pty bash
-```
+$ srun -N 1 --exclusive -t 0:60:00 --reservation=arenard_12 -p short --pty bash
+``` 
 
-Load verificarlo module,
+Load verificarlo module on both terminals,
 
 ```
 $ module load verificarlo
