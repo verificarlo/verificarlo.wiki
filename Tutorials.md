@@ -38,4 +38,4 @@ Load verificarlo module on both terminals,
 $ module load verificarlo
 ```
 
-Follow the instructions in the pdf Tutorial handout.
+Follow the instructions in the pdf tutorial handout at the top of this page.
