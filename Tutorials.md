@@ -37,3 +37,5 @@ Load verificarlo module on both terminals,
 ```
 $ module load verificarlo
 ```
+
+Follow the instructions in the pdf Tutorial handout.
