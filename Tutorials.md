@@ -1,41 +1,17 @@
 ## Tutorial for Verificarlo -- Tchebychev polynomial evaluation
 
-This tutorial demonstrates how to use Verificarlo to study and improve the numerical accuracy of Tchebychev polynomial evaluation. Currently, it is available both in French and in English.
+This tutorial demonstrates how to use Verificarlo to study and improve the numerical accuracy of programs.
 
-* [Tutorial handout in French (tutorial-verificarlo-fr.pdf)](https://github.com/verificarlo/verificarlo/files/2486331/tutorial-verificarlo-fr.pdf)
-* [Tutorial handout in English (tutorial-verificarlo-en.pdf)](https://github.com/verificarlo/verificarlo/files/2486412/tutorial-verificarlo-en.pdf)
-* [Tutorial sources (tp-verificarlo-sources.tar.gz)](https://github.com/verificarlo/verificarlo/files/2131134/tp-verificarlo-sources.tar.gz)
+* [Tutorial handout in English (verificarlo-tutorial.pdf)](https://github.com/verificarlo/verificarlo/files/3651300/verificarlo-tutorial.pdf)
+* [Tutorial sources (verificarlo-tutorial.tar.gz)](https://github.com/verificarlo/verificarlo/files/3651289/verificarlo-tutorial.tar.gz)
 
-### Instructions for hands-out exercices at [ROMEO 29th VI-HPS](https://romeo.univ-reims.fr/VIHPS)
+### Instructions for hands-out exercices at [IXPUG19](https://www.ixpug.org/ixpug-annualconf-2019)
 
-Log into romeologin1.univ-reims.fr with X11 forwarding
-
-```
-$ ssh -Y romeologin1.univ-reims.fr
-```
-
-Retrieve and unpack the tutorial sources,
+Log into the provided CERN nodes with 
 
 ```
-$ wget -qO- https://github.com/verificarlo/verificarlo/files/2131134/tp-verificarlo-sources.tar.gz | tar xzv
-tp-verificarlo-sources/
-tp-verificarlo-sources/Makefile
-tp-verificarlo-sources/tchebychev.c
-tp-verificarlo-sources/plot.py
-tp-verificarlo-sources/run.sh
-```
-
-Open a second terminal, and allocate one interactive node in the vihps partition to run verificarlo jobs,
-you will keep the first terminal on the mainframe for plotting and visualizing results,
-
-```
-$ srun -N 1 --exclusive -t 0:60:00 --reservation=arenard_12 -p short --pty bash
-``` 
-
-Load verificarlo module on both terminals,
-
-```
-$ module load verificarlo
+# The password and the node number will be given during the tutorial session
+$ ssh verificarlo19@ixpug19-[01-15].cern.ch
 ```
 
 Follow the instructions in the pdf tutorial handout at the top of this page.
