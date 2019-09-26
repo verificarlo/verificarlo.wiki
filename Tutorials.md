@@ -11,7 +11,7 @@ Log into the provided CERN nodes with
 
 ```
 # The password and the node number will be given during the tutorial session
-$ ssh verificarlo19@ixpug19-[01-15].cern.ch
+$ ssh -X verificarlo19@ixpug19-[01-15].cern.ch
 ```
 
 Follow the instructions in the pdf tutorial handout at the top of this page.
