@@ -2,8 +2,7 @@
 
 This tutorial demonstrates how to use Verificarlo to study and improve the numerical accuracy of programs.
 
-* [Tutorial handout in English (verificarlo-tutorial.pdf)]
-(https://github.com/verificarlo/verificarlo/files/4650158/main-en.pdf)
+* [Tutorial handout in English (verificarlo-tutorial.pdf)](https://github.com/verificarlo/verificarlo/files/4650158/main-en.pdf)
 * [Tutorial sources (verificarlo-tutorial.tar.gz)](https://github.com/verificarlo/verificarlo/files/3651289/verificarlo-tutorial.tar.gz)
 
 ### Instructions for hands-out exercices
